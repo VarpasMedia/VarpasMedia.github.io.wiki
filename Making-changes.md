@@ -7,4 +7,5 @@
 7. We will now 'push' the changes from our local-repo to the remote-repo. Once the changes are pushed to the remote-repo (at github.com) the application will be automatically deployed and you can visit the Varpas website and see the changes. The best way to push the changes is to use 'github desktop client' -
    1. Just observe that the files you changed appear in it
    2. Write a summary (aka comment, about what change you are pushing)
-   3. Hit `Commit to ...`
+   3. Hit `Commit to ...` (blue button on the left-pane bottom)
+   4. Hit 'Push Commit' (blue button which appears after you commit on the right pane)
